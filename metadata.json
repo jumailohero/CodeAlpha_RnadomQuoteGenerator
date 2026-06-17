@@ -1,0 +1,6 @@
+{
+  "name": "Random Quote Generator",
+  "description": "An elegant, clean, and minimalist random quote generator powered by Server-Side AI and Zustand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
